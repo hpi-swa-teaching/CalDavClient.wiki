@@ -20,3 +20,12 @@ _Keep these standards in mind when you contribute to the project_
 * Assign a moderator (alternating between all members of the team) 
 * Before a client / tutor / Henrik meeting: meet to prepare slides (e.g. with user stories)
 * Also before a client / tutor / Henrik meeting: make a plan (questions to ask, things to discuss, ...) 
+
+### Writing user stories 
+* Schema: "als x (Kunde/User) möchte ich y, weil z"
+* Example: "Als Kunde möchte ich ein Kontaktbuch in meinem Kalender, weil ich eine Übersicht über alle E-Mailadressen haben möchte."
+* First sentence fixed, reason for the feature ("weil...") can be longer (1 - 2 sentences ideal)
+* Not too "fein" (e.g. adding a button) but also not too "grob"
+* Not technical
+* Add acceptance criteria, internal steps 
+
