@@ -17,6 +17,7 @@ _Keep these standards in mind when you contribute to the project_
 * Use _ between words 
 
 ### Meetings
+* Best: ask any follow-up questions before the meeting (time is short!)
 * Assign a moderator (alternating between all members of the team) 
 * Before a client / tutor / Henrik meeting: meet to prepare slides (e.g. with user stories)
 * Also before a client / tutor / Henrik meeting: make a plan (questions to ask, things to discuss, ...) 
