@@ -12,9 +12,10 @@ _Keep these standards in mind when you contribute to the project_
 
 ### Naming branches 
 * Use English
-* Use issue number as a prefix, then add :
-* Lower case at the beginning of the name 
-* Use _ between words 
+* Use #issuenumber as a prefix
+* Lower case 
+* Use _ between words
+* Example: #10_update_wiki 
 
 ### Meetings
 * Best: ask any follow-up questions before the meeting (time is short!)
