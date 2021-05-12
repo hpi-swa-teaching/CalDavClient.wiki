@@ -2,6 +2,7 @@
 
 * We want motivated + rested developers 
 * Working overtime ahould be avoided 
+* Take regular breaks between programming sessions 
 * Rituals and rewards 
 
 ### Pair programming 🤜🤛
