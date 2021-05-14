@@ -4,7 +4,8 @@ _Keep these standards in mind when you contribute to the project_
 * Pull from develop branch 
 
 ### While working 
-* Commit changes regularly and push to origin 
+* Commit changes regularly and push to origin
+* Update class comments
 
 ### Writing commit messages 
 * Use English 
