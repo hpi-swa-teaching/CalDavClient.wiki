@@ -6,6 +6,7 @@ _Keep these standards in mind when you contribute to the project_
 ### While working 
 * Commit changes regularly and push to origin
 * Update class comments
+* every hour take at least a five minute long break 
 
 ### Writing commit messages 
 * Use English 
