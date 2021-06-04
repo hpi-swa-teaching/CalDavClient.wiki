@@ -8,6 +8,14 @@ _Keep these standards in mind when you contribute to the project_
 * Update class comments
 * every hour take at least a five minute long break 
 
+### Code Standards
+* Instance variables should be named after their expected class
+* methods should never end with a dot
+* leave spaces between method and arguments
+* leave spaces after return operator ^
+* leave an empty line after declaration of temporary variables 
+* leave an empty line after method name and arguments
+
 ### Writing commit messages 
 * Use English 
 * Finish this sentence: “Merging this commit will…”
