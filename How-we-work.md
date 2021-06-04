@@ -15,6 +15,7 @@ _Keep these standards in mind when you contribute to the project_
 * leave spaces after return operator ^
 * leave an empty line after declaration of temporary variables 
 * leave an empty line after method name and arguments
+* indents after idioms learned in SWA
 
 ### Writing commit messages 
 * Use English 
