@@ -13,7 +13,7 @@ _Keep these standards in mind when you contribute to the project_
 * methods should never end with a dot
 * leave spaces between method and arguments
 * leave spaces after return operator ^
-* leave spaces before and after @
+* leave spaces before and after := and @
 * leave an empty line after declaration of temporary variables 
 * leave an empty line after method name and arguments
 * indents after idioms learned in SWA
