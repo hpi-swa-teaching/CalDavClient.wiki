@@ -1,22 +1,22 @@
 _Keep these standards in mind when you contribute to the project_
 
 ### Before your first contribution 
-* Pull from develop branch 
+* Pull from remote (develop) branch 
 
 ### While working 
 * Commit changes regularly and push to origin
 * Update class comments
-* every hour take at least a five minute long break 
+* Every hour take at least a five minute break 
 
 ### Code Standards
 * Instance variables should be named after their expected class
-* methods should never end with a dot
-* leave spaces between method and arguments
-* leave spaces after return operator ^
-* leave spaces before and after := and @
-* leave an empty line after declaration of temporary variables 
-* leave an empty line after method name and arguments
-* indents after idioms learned in SWA
+* Methods should never end with a dot
+* Leave spaces between method and arguments
+* Leave spaces after return operator ^
+* Leave spaces before and after := and @
+* Leave an empty line after declaration of temporary variables 
+* Leave an empty line after method name and arguments
+* Indents after idioms learned in SWA
 
 ### Writing commit messages 
 * Use English 
@@ -32,8 +32,8 @@ _Keep these standards in mind when you contribute to the project_
 ### Meetings
 * Best: ask any follow-up questions before the meeting (time is short!)
 * Assign a moderator (alternating between all members of the team) 
-* Before a client / tutor / Henrik meeting: meet to prepare slides (e.g. with user stories)
-* Also before a client / tutor / Henrik meeting: make a plan (questions to ask, things to discuss, ...) 
+* Before a client / tutor meeting: meet to prepare slides (e.g. with user stories)
+* Also before a client / tutor meeting: make a plan (questions to ask, things to discuss, ...) 
 
 ### Writing user stories 
 * Schema: "als x (Kunde/User) möchte ich y, weil z"
