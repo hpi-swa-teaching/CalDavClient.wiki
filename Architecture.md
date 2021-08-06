@@ -1,4 +1,4 @@
-![Klassendiagramm](https://user-images.githubusercontent.com/82374600/117995956-06e7cc80-b342-11eb-92f8-36c2404804cb.png)
+![Klassendiagramm](https://github.com/hpi-swa-teaching/CalDavClient/files/6946165/Calendar_Klassendiagramm-5-2-2-3.vpd-2.pdf)
 
 (Diagram by 2018 SWT Calendar Team)
 
