@@ -1,5 +1,22 @@
+## Workflow and Coding Standards
+In determining workflow and coding standards for our project we were very much inspired by the last groups [How To Page](https://github.com/hpi-swa-teaching/CalDavClient/wiki/How-to-CalDav, so reading that might help you as well! We came to use the Coding Standards of the CalDav group extended by a few additional rules:
 
-Some important technical detail:
+### CalDav Coding Standards
+* Instance variables should be named after their expected class
+* Methods should never end with a dot
+* Leave spaces between method and arguments
+* Leave spaces after return operator ^
+* Leave spaces before and after := and @
+* Leave an empty line after declaration of temporary variables
+* Leave an empty line after method name and arguments
+* Indents after idioms learned in SWA
+### Additional Coding Standards
+* for parameter names use the most specific expected class/datatype (e.g. aNumber/aSCMEventMorph instead of anObject/aParameter)
+* do not write class comments in the first person point of view
+* use one space before/after | when declaring local variables
+* use one tab for indentation except for cascades after a return statement. Use two tabs here. Otherwise it does not look indented at all.
+
+## Further technical details
 
 * Dialogs for creating / editing events have basic validation. For example, they won't allow a user to save an event that ends before it starts. We also have validation directly on the input fields (hour between 0 and 23, minute between 0 and 59 and so on). For the day input field we generically limit the possible user input to be between 1 and 31. We are aware that this is not accurate for every month but thought it could cause weird issues that make it annoying for the user to switch between months. Also, some meaningful restrictions here made more sense to us than no restriction at all (there is no 235214th day).
 
