@@ -9,6 +9,8 @@ Currently this repository contains two different projects. The older CalDavClien
 
 * view the [architecture](https://github.com/hpi-swa-teaching/CalDavClient/wiki/SCM-Architecture) as a class diagramm
 
+* find our [presentation](https://unipotsdamde-my.sharepoint.com/:p:/g/personal/belana_zwadsich_uni-potsdam_de/EYk0SAN3KvZJpAIwtx2nFYkBr2JpjzyoSTYzoaqhDNcw5Q?e=dEYbTx) slides
+
 
 ## CalDav
 ### This wiki is a good place to start if you want to...  
