@@ -1,3 +1,5 @@
+The most current version of the SCM project can be found on the develop branch.
+
 ## Workflow and Coding Standards
 In determining workflow and coding standards for our project we were very much inspired by the last groups [How To Page](https://github.com/hpi-swa-teaching/CalDavClient/wiki/How-to-CalDav), so reading that might help you as well! We came to use the Coding Standards of the CalDav group extended by a few additional rules:
 
