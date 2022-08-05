@@ -16,7 +16,7 @@ In determining workflow and coding standards for our project we were very much i
 * use one space before/after | when declaring local variables
 * use one tab for indentation except for cascades after a return statement. Use two tabs here. Otherwise it does not look indented at all.
 
-## Further technical details
+## Further Technical Details
 
 * Dialogs for creating / editing events have basic validation. For example, they won't allow a user to save an event that ends before it starts. We also have validation directly on the input fields (hour between 0 and 23, minute between 0 and 59 and so on). For the day input field we generically limit the possible user input to be between 1 and 31. We are aware that this is not accurate for every month but thought it could cause weird issues that make it annoying for the user to switch between months. Also, some meaningful restrictions here made more sense to us than no restriction at all (there is no 235214th day).
 
