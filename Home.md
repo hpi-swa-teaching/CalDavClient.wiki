@@ -2,7 +2,7 @@
 
 Hey new team! 
 
-Currently this repository contains two different projects. The older CalDavClient is a calendar app that was mainly based on ToolBuilder. Because ToolBuilder lacked flexibility we were asked to create a new, morphic-based calendar app. This has come to be the SCM (Squeak CAlendar Morphic) Project now, which is based on Morphic and only uses ToolBuilder for certain dialog windows. You can find information about both projects in the sections below. The Issues were tagged accordingly as well.
+Currently this repository contains two different projects. The older CalDavClient is a calendar app that was mainly based on ToolBuilder. Because ToolBuilder lacked flexibility we were asked to create a new, morphic-based calendar app. This has come to be the SCM (Squeak CAlendar Morphic) project now, which is based on Morphic and only uses ToolBuilder for certain dialog windows. You can find information about both projects in the sections below. The Issues were tagged accordingly as well.
 ## CalDav
 ### This wiki is a good place to start if you want to...  
 * find out [what](https://github.com/hpi-swa-teaching/CalDavClient/wiki/How-to-CalDav) worked for us in terms of workflow and coding standards  
