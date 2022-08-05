@@ -13,8 +13,9 @@ Currently this repository contains two different projects. The older CalDavClien
 
 ## SCM
 * [how to](https://github.com/hpi-swa-teaching/CalDavClient/wiki/How-To-SCM) get started developing the SCM project
+
 * view the [architecture](https://github.com/hpi-swa-teaching/CalDavClient/wiki/SCM-Architecture) as a class diagramm
-* view our [presentation](https://drive.google.com/file/d/1h4BIvb8r68IpltvQrsAv5LpojP7lxoHh/view?usp=sharing) slides
+
 
 ***
 
